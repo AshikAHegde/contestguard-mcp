@@ -14,15 +14,10 @@ export async function delLive(contestId) {
 export async function isAnyLive() {
   let cursor = "0";
   do {
-    const [next, keys] = await redis.scan(
-      cursor,
-      "MATCH",
-      PREFIX + "*",
-      "COUNT",
-      100,
-    );
+    const [next, keys] = await redis.scan( cursor, "MATCH", PREFIX + "*", "COUNT", 100, );
     if (keys.length > 0) return true;
     cursor = next;
   } while (cursor !== "0");
   return false;
 }
+  
