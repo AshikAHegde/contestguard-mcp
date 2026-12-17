@@ -6,9 +6,17 @@
   "main": "index.js",
   "scripts": {
     "server": "node src/server.js",
-    "worker": "node src/worker.js" ,
-    "test:embed": "node test/embed.test.js"
- 
+    "worker": "node src/worker.js",
+    "test:embed": "node test/embed.test.js",
+    "test:live-flag": "node test/liveFlag.test.js",
+    "test:contest-api": "node test/contestApi.test.js",
+    "test:question-api": "node test/questionApi.test.js",
+    "test:queue": "node test/queue.test.js",
+    "test:daily-sync": "node test/dailySync.test.js",
+    "test:start-contest": "node test/startContest.test.js",
+    "test:end-contest": "node test/endContest.test.js",
+    "test:matcher": "node test/matcher.test.js",
+    "test:server": "node test/server.test.js"
   },
   "keywords": [],
   "author": "",
@@ -19,6 +27,7 @@
     "bullmq": "^6.7.14",
     "dotenv": "^18.0.10",
     "ioredis": "^6.1.1",
+    "mcp-use": "^2.13.4",
     "pg": "^8.23.1",
     "zod": "^4.6.7"
   }
